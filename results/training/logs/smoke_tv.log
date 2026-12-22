@@ -1,0 +1,4 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 31.49it/s]
+{"stage": "train", "epoch": 1, "optimizer_step": 1, "micro_step": 2, "last_microbatch_loss": 0.8606416583061218}
+{"stage": "validation", "epoch": 1, "optimizer_step": 1, "valid_answer_tokens": 1817, "greedy_acceptance_proxy": 0.9328563566318107, "sampling_acceptance_proxy": 0.9335102003619247, "mean_teacher_student_kl": 0.07748944456261071}
+{"checkpoint_saved": "checkpoints/smoke/tv/seed-0/model", "summary": "checkpoints/smoke/tv/seed-0/training_metrics.json"}

@@ -1,0 +1,4 @@
+method,n_seeds,greedy_proxy_mean,greedy_proxy_delta_vs_kd,sampling_proxy_mean,sampling_proxy_delta_vs_kd,validation_kl_mean,validation_kl_delta_vs_kd,metric_scope
+kd,3,0.9413709499669385,0.0,0.9356949580497037,0.0,0.07893129306564106,0.0,teacher_forced_validation_proxy_not_speculative_decoding
+mask,3,0.9397772163917194,-0.0015937335752190807,0.9241268419058879,-0.01156811614381581,0.08595574171549063,0.007024448649849566,teacher_forced_validation_proxy_not_speculative_decoding
+tv,3,0.940559954335577,-0.0008109956313614441,0.92904406616896,-0.006650891880743748,0.08215174576126741,0.003220452695626347,teacher_forced_validation_proxy_not_speculative_decoding

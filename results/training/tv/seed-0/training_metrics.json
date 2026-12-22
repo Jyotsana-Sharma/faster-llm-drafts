@@ -1,0 +1,30 @@
+{
+  "method": "tv",
+  "seed": 0,
+  "learning_rate": 1e-05,
+  "optimizer_steps": 436,
+  "micro_steps": 3488,
+  "epochs_completed": 2,
+  "effective_batch_size": 32,
+  "train_examples_used": 6973,
+  "validation_examples_used": 500,
+  "last_microbatch_loss": 0.7127459049224854,
+  "validation": {
+    "valid_answer_tokens": 117962,
+    "greedy_acceptance_proxy": 0.9406842881605941,
+    "sampling_acceptance_proxy": 0.9288660548969077,
+    "mean_teacher_student_kl": 0.08224721678142373
+  },
+  "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "target_model": "Qwen/Qwen2.5-3B-Instruct",
+  "precision": "bf16",
+  "lora": false,
+  "max_length": 1024,
+  "train_sha256": "bafd46c920b21a0854a1899773abbc59414ffbcb0f69a11ca571f7f604e20d4a",
+  "validation_sha256": "2e07b3b9ef9ee3dd1b956e8798b7e6a48afbd5e74cd018aa5d0c5bf5bddf3ac8",
+  "wall_seconds": 943.846,
+  "peak_gpu_allocated_gb": 14.258,
+  "model_path": "checkpoints/tv/seed-0/model",
+  "model_format": "full_huggingface_model",
+  "valid_full_experiment": true
+}

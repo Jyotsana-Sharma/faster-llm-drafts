@@ -1,0 +1,27 @@
+{
+  "dataset": "openai/gsm8k",
+  "config": "main",
+  "seed": 42,
+  "val_size": 500,
+  "test_size": 300,
+  "train_source_size": 7473,
+  "test_source_size": 1319,
+  "splits": {
+    "val": {
+      "count": 500,
+      "path": "data/splits/val_prompts.jsonl",
+      "sha256": "cf25d6d02d9ebf175ba8148596c69a8826a261a0fce81075fb5ae349aaaa692a"
+    },
+    "train": {
+      "count": 6973,
+      "path": "data/splits/train_prompts.jsonl",
+      "sha256": "3163aaeae50e036b130daaec591eb2ce2bebe9aff949c753aeb78f0d8e00d286"
+    },
+    "test": {
+      "count": 300,
+      "path": "data/splits/test_prompts.jsonl",
+      "sha256": "5f63c2247dc4068948a4fd1a158d5d401d7493e60f21faa6881d85167dc6ea56"
+    }
+  },
+  "note": "Official GSM8K reference answers are intentionally not saved or used; only teacher completions are distilled."
+}

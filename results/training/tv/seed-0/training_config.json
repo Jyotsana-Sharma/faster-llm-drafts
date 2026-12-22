@@ -1,0 +1,76 @@
+{
+  "method": "tv",
+  "seed": 0,
+  "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "target_model": "Qwen/Qwen2.5-3B-Instruct",
+  "precision": "bf16",
+  "effective_batch_size": 32,
+  "optimizer": "AdamW",
+  "scheduler": "constant",
+  "loss_interface": "src.losses.loss_fn",
+  "tokenizer_check": {
+    "vocab_size": 151643,
+    "tokenizer_size": 151665,
+    "eos_token_id": 151645,
+    "compatible": true
+  },
+  "dataset": {
+    "train": {
+      "records": 6973,
+      "answer_tokens": 1645600,
+      "source_splits": {
+        "train": 6973
+      },
+      "sha256": "bafd46c920b21a0854a1899773abbc59414ffbcb0f69a11ca571f7f604e20d4a"
+    },
+    "validation": {
+      "records": 500,
+      "answer_tokens": 117962,
+      "source_splits": {
+        "train": 500
+      },
+      "sha256": "2e07b3b9ef9ee3dd1b956e8798b7e6a48afbd5e74cd018aa5d0c5bf5bddf3ac8"
+    }
+  },
+  "train_examples_used": 6973,
+  "validation_examples_used": 500,
+  "expected_optimizer_steps": 436,
+  "configuration": {
+    "config": "configs/runs/tv_seed_0.json",
+    "loss": "tv",
+    "seed": 0,
+    "smoke_test": false,
+    "show_config": false,
+    "train_data": "data/generated/train.jsonl",
+    "validation_data": "data/generated/val.jsonl",
+    "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "target_model": "Qwen/Qwen2.5-3B-Instruct",
+    "output_root": "checkpoints",
+    "epochs": 2,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "batch_size": 4,
+    "gradient_accumulation": 8,
+    "validation_batch_size": 1,
+    "max_length": 1024,
+    "max_grad_norm": 1.0,
+    "precision": "auto",
+    "gradient_checkpointing": true,
+    "lora": false,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "max_train_samples": 0,
+    "max_val_samples": 0,
+    "max_steps": 0,
+    "skip_initial_validation": false,
+    "skip_validation": false,
+    "overwrite": false
+  },
+  "package_versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6"
+  },
+  "device_name": "NVIDIA A100-SXM4-40GB",
+  "note": "Quick acceptance metrics are teacher-forced proxies, not end-to-end decoding acceptance or speedup."
+}

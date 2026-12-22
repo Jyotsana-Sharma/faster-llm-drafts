@@ -1,0 +1,5 @@
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:26<00:26, 26.53s/it]Fetching 2 files: 100%|██████████| 2/2 [00:26<00:00, 13.31s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.06s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.30it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.23it/s]
+{"stage": "train", "epoch": 1, "optimizer_step": 1, "micro_step": 2, "last_microbatch_loss": 0.5073040723800659}
+{"stage": "validation", "epoch": 1, "optimizer_step": 1, "valid_answer_tokens": 1817, "greedy_acceptance_proxy": 0.9361585030269676, "sampling_acceptance_proxy": 0.9345231337014567, "mean_teacher_student_kl": 0.07780298664468818}
+{"checkpoint_saved": "checkpoints/smoke/mask/seed-0/model", "summary": "checkpoints/smoke/mask/seed-0/training_metrics.json"}

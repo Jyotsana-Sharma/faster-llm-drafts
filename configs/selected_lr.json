@@ -1,0 +1,24 @@
+{
+  "selected_lr": 1e-05,
+  "selection_seed": 0,
+  "criterion": "highest mean of greedy and sampling teacher-forced acceptance proxies; tie break on lower validation KL",
+  "note": "The final kd/mask/tv runs must all reuse this LR, the same data, steps, seeds, and optimizer.",
+  "candidates": [
+    {
+      "lr": 1e-05,
+      "score": 0.9384995411016399,
+      "valid_answer_tokens": 117962,
+      "greedy_acceptance_proxy": 0.9414218138044455,
+      "sampling_acceptance_proxy": 0.9355772683988343,
+      "mean_teacher_student_kl": 0.07885082864387036
+    },
+    {
+      "lr": 3e-05,
+      "score": 0.9372605555188618,
+      "valid_answer_tokens": 117962,
+      "greedy_acceptance_proxy": 0.9395228972041844,
+      "sampling_acceptance_proxy": 0.9349982138335391,
+      "mean_teacher_student_kl": 0.08284234176992822
+    }
+  ]
+}

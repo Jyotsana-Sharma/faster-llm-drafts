@@ -1,0 +1,40 @@
+{
+  "pair": {
+    "same_vocab": true,
+    "same_chat_template": true,
+    "same_ids_for_sample": true,
+    "tokenizer_len": 151665,
+    "target_vocab_size": 151936,
+    "draft_vocab_size": 151936,
+    "shared_vocab_size": 151936,
+    "target_eos": [
+      151643,
+      151645
+    ],
+    "draft_eos": [
+      151643,
+      151645
+    ],
+    "vocab_covers_tokenizer": true,
+    "ok": true
+  },
+  "lossless": {
+    "prompts": 10,
+    "identical": 10,
+    "mismatches": [],
+    "note": "A mismatch with a tiny top-2 gap is a floating-point tie, not a bug. Use --dtype float32."
+  },
+  "cache_equals_no_cache": true,
+  "replay_agrees_with_loop": {
+    "prompts": 10,
+    "agree": 10
+  },
+  "sampling_acceptance": {
+    "measured_alpha": 0.89125,
+    "mean_sum_min_pq": 0.8864687795005739,
+    "checked": 800,
+    "difference": 0.0047812204994260865,
+    "standard_error": 0.009457352013446106,
+    "ok": true
+  }
+}

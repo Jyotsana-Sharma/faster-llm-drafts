@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# OS / archives
+.DS_Store
+__MACOSX/
+*.zip
+
+# Large artefacts (kept outside git: model weights, generated data, raw evaluation logs)
+/checkpoints/
+/assets/
+/logs/
+data/generated/
+results/references/
+results/token_logs/
+*.safetensors
+*.bin
+
+# Report drafts (kept out of the repository)
+docs/report/
+report/

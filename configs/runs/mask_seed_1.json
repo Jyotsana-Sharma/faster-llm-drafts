@@ -1,0 +1,20 @@
+{
+  "loss": "mask",
+  "seed": 1,
+  "draft_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "target_model": "Qwen/Qwen2.5-3B-Instruct",
+  "train_data": "data/generated/train.jsonl",
+  "validation_data": "data/generated/val.jsonl",
+  "output_root": "checkpoints",
+  "epochs": 2,
+  "learning_rate": 1e-5,
+  "weight_decay": 0.01,
+  "batch_size": 4,
+  "gradient_accumulation": 8,
+  "validation_batch_size": 1,
+  "max_length": 1024,
+  "max_grad_norm": 1.0,
+  "precision": "auto",
+  "gradient_checkpointing": true,
+  "lora": false
+}
